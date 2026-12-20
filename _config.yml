@@ -1,0 +1,16 @@
+title: EA / QA Notes
+description: Study notes on software testing
+url: https://elaleksap.com
+
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+
+aux_links:
+  Profile: /
+
+defaults:
+  - scope:
+      path: "notes"
+    values:
+      layout: default
