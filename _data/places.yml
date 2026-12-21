@@ -1,0 +1,12 @@
+# Places in the Netherlands.
+
+
+- name: Muiderslot
+  city: Muiden
+  status: want
+  lat: 52.33995406932894
+  lon: 5.068735772520284
+  how_to_get: Train to Weesp, then a bus to Muiden Centrum, then walk about 11 minutes
+  see: Castle
+  visited: ""
+
